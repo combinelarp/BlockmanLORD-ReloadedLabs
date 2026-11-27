@@ -1,4 +1,7 @@
 # BlockmanLORD, a big project and a big remake
+# ReloadedLabs Fork and what im going to do?
+- Add LordCore Engine
+- make GameServer support 10068
 
 # hello i forked this for testing with things
 
