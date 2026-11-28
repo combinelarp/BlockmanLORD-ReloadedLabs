@@ -1,7 +1,12 @@
 # BlockmanLORD, a big project and a big remake
 # ReloadedLabs Fork and what im going to do?
+
+# Done
 - Add LordCore Engine
-- make GameServer support 10068
+- make GameServer support 10096
+
+# TODO :
+- fix most of the bugs 
 
 # hello i forked this for testing with things
 
@@ -20,13 +25,8 @@
 
 ## Compile:
 
-### Download Boost source code and add it on libs and rename the folder on boost
+- U need to generate Win32 Microsoft Visual Studio Project not x64!!!! otherwise it wont build
 
-### Download lua 5.4.3 source and add it on libs with name lua
-
-### Download GLFW source and add it on libs
-
-### Download ZLIB source and add it on libs
 
 ### Build CMake
 
