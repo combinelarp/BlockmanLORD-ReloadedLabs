@@ -4,9 +4,11 @@
 # Done
 - Add LordCore Engine
 - make GameServer support 10096
-
+- make other players replicate
 # TODO :
-- fix most of the bugs 
+- Fix Movement bugs on S2C
+
+
 
 # hello i forked this for testing with things
 
@@ -25,8 +27,13 @@
 
 ## Compile:
 
-- U need to generate Win32 Microsoft Visual Studio Project not x64!!!! otherwise it wont build
+### Download Boost source code and add it on libs and rename the folder on boost
 
+### Download lua 5.4.3 source and add it on libs with name lua
+
+### Download GLFW source and add it on libs
+
+### Download ZLIB source and add it on libs
 
 ### Build CMake
 

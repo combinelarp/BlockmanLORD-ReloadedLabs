@@ -1,3 +1,10 @@
+###############################################################################
+# BlockmanLORD - .gitignore
+###############################################################################
+
+# ---------------------------------------------------------------------------
+# Existing CMake entries (kept)
+# ---------------------------------------------------------------------------
 CMakeLists.txt.user
 CMakeCache.txt
 CMakeFiles
@@ -10,3 +17,140 @@ compile_commands.json
 CTestTestfile.cmake
 _deps
 CMakeUserPresets.json
+
+# ---------------------------------------------------------------------------
+# Build trees (out-of-source builds; keep your `build/` and `dev/probe/build/`
+# out of the repo)
+# ---------------------------------------------------------------------------
+build/
+dev/probe/build/
+*/build*/
+bin/
+bin/Debug/
+bin/Release/
+lib/
+lib/Debug/
+lib/Release/
+
+# ---------------------------------------------------------------------------
+# Microsoft Visual Studio / MSVC
+# ---------------------------------------------------------------------------
+*.sln
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.ipch
+*.pdb
+*.idb
+*.ilk
+*.exp
+*.lib
+*.a
+*.dll
+*.exe
+*.app
+*.aps
+*.ncb
+*.opensdf
+*.sdf
+*.tlog/
+*.lastbuildstate
+*.recipe
+Debug/
+Release/
+x64/
+x86/
+ARM/
+ARM64/
+
+# ---------------------------------------------------------------------------
+# Logs / runtime artifacts
+# ---------------------------------------------------------------------------
+*.log
+logs/
+*.dmp
+*.crashdump
+server.log
+
+# ---------------------------------------------------------------------------
+# IDE / editor
+# ---------------------------------------------------------------------------
+.vscode/
+.idea/
+*.code-workspace
+*.swp
+*.swo
+.vs
+*~
+
+# ---------------------------------------------------------------------------
+# OS-generated files
+# ---------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ---------------------------------------------------------------------------
+# Large prebuilt dependencies / binary assets (source tracked separately)
+# ---------------------------------------------------------------------------
+# Engine Win32 dependency binaries (lib/dll only; headers are in engine/)
+engine/Dependencies/*/Win32/Lib/
+engine/Dependencies/*/Win32/Bin/
+engine/Dependencies/*/win32/lib/
+engine/Dependencies/FreeImage/Win32/Bin/
+engine/Dependencies/Lua/Win32/Lib/
+
+# Logic Win32 dependency binaries
+logic/dependencies/*/win32/lib/
+logic/dependencies/win32/raknet/lib/
+
+# Boost (submodule - tracked via .gitmodules, not committed here)
+libs/boost/bin.v2/
+libs/boost/libs/*/bin/
+libs/boost/dist/
+
+# ---------------------------------------------------------------------------
+# Media / game assets (large binary map/texture/audio files; keep only
+# small text configs/Scripts under version control)
+# ---------------------------------------------------------------------------
+Media/
+Media/map/
+Media/maps/
+Media/Textures/
+Media/Actor/
+Media/Skins/
+Media/Effects/
+Media/GUI/
+Media/Lang/
+Media/Decorate/
+Media/Font/
+
+# Keep these small text configs (explicitly un-ignore if you add Media/ to
+# the ignore above and want them tracked):
+#!Media/resource.cfg
+#!Media/engineVersion.json
+#!Media/Scripts/
+
+# ---------------------------------------------------------------------------
+# Python / tooling
+# ---------------------------------------------------------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.dev_tools/
+
+# ---------------------------------------------------------------------------
+# Misc
+# ---------------------------------------------------------------------------
+*.orig
+*.bak
+*.rej
+vendor/
+*.log
